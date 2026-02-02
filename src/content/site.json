@@ -1,0 +1,20 @@
+{
+  "name": "IMO Investimentos",
+  "tagline": "Imóvel como negócio.",
+  "description": "Estruturamos investimentos imobiliários para investidores brasileiros",
+  "language": "pt-BR",
+  "contact": {
+    "phone": "+55 XXX XXX XXXX",
+    "whatsapp": "+380970530699",
+    "email": "contato@imoinvestimentos.com.br",
+    "address": "Brasil / Portugal"
+  },
+  "social": {
+    "instagram": "",
+    "linkedin": "",
+    "facebook": ""
+  },
+  "links": {
+    "group": "https://molteplici-group.vercel.app"
+  }
+}

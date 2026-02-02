@@ -1,0 +1,29 @@
+{
+  "title": "Fale Conosco",
+  "subtitle": "Vamos falar sobre investimento.",
+  "description": "A primeira conversa é para entender seu perfil, seus objetivos e explicar como funcionam os negócios imobiliários estruturados pela IMO Investimentos.",
+  "cta": "Invista em imóveis como negócio. Invista com método.",
+  "form": {
+    "name": {
+      "label": "Nome",
+      "placeholder": "Seu nome"
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "Seu email"
+    },
+    "phone": {
+      "label": "Telefone",
+      "placeholder": "Seu telefone"
+    },
+    "message": {
+      "label": "Mensagem",
+      "placeholder": "Como podemos ajudar?"
+    },
+    "submit": "Enviar Mensagem"
+  },
+  "whatsapp": {
+    "text": "Falar no WhatsApp",
+    "number": "380970530699"
+  }
+}

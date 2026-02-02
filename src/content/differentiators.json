@@ -1,0 +1,38 @@
+{
+  "title": "Nosso Diferencial",
+  "subtitle": "O diferencial da IMO está em transformar investimento imobiliário em negócio imobiliário.",
+  "description": "Enquanto o mercado trata imóveis como compra e espera, ou vende modelos baseados em futurologia, a IMO estrutura operações onde o lucro vem da execução: aquisição estratégica, projeto, licenciamento, construção e venda.",
+  "points": {
+    "title": "Aqui o investidor sabe:",
+    "list": [
+      "onde o dinheiro está",
+      "como ele será utilizado",
+      "qual é o risco real",
+      "de onde vem o retorno"
+    ]
+  },
+  "highlight": "Rentabilidade não é promessa. É consequência de um negócio bem executado.",
+  "whyInvest": {
+    "title": "Por Que Investir com a IMO",
+    "description": "Porque o mercado financeiro, na maior parte das vezes, afasta o investidor do ativo real e do controle sobre o que está acontecendo com o dinheiro. E porque os modelos mais comuns de \"investimento em imóveis\" raramente entregam bons resultados quando todos os custos e riscos são considerados. A IMO existe para investir de outra forma: com ativo real, operação clara e geração de valor por execução. O dinheiro não fica parado esperando o tempo passar. Ele trabalha dentro de um negócio."
+  },
+  "models": {
+    "title": "Modelos de Investimento",
+    "description": "A IMO estrutura diferentes modelos de investimento conforme o perfil e o objetivo do investidor, sempre com base em negócios imobiliários reais e com critérios claros de risco, retorno e prazo. O foco principal é a geração de capital por meio de operações de valorização e venda."
+  },
+  "security": {
+    "title": "Segurança, Transparência e Lastro Real",
+    "description": "Os investimentos estruturados pela IMO são lastreados em ativos reais e organizados com critérios técnicos e jurídicos claros.",
+    "points": [
+      "Análise de viabilidade antes da entrada do investidor",
+      "Contratos objetivos entre as partes",
+      "Acompanhamento do projeto ao longo de todo o ciclo",
+      "Alinhamento de interesses: a IMO só ganha quando o negócio dá certo"
+    ],
+    "note": "O investidor investe sabendo onde o dinheiro está e como ele será rentabilizado."
+  },
+  "whyPortugal": {
+    "title": "Por Que Portugal / Europa",
+    "description": "Portugal oferece um ambiente estável para a execução de negócios imobiliários: segurança jurídica, mercado ativo e moeda forte. Isso permite estruturar e executar o modelo com mais previsibilidade. Mas é importante reforçar: Portugal é o meio. O foco é o negócio."
+  }
+}

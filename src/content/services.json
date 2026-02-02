@@ -1,0 +1,43 @@
+{
+  "title": "Como a IMO Trabalha",
+  "subtitle": "Na IMO, investir significa participar do ciclo completo de um empreendimento imobiliário.",
+  "items": [
+    {
+      "id": "selecao",
+      "name": "Seleção e Aquisição",
+      "description": "Seleção e aquisição do ativo (terreno, imóvel ou oportunidade com potencial).",
+      "icon": "search"
+    },
+    {
+      "id": "enquadramento",
+      "name": "Enquadramento",
+      "description": "Enquadramento técnico e financeiro do negócio.",
+      "icon": "chart"
+    },
+    {
+      "id": "projeto",
+      "name": "Projeto",
+      "description": "Projeto e compatibilização técnica.",
+      "icon": "blueprint"
+    },
+    {
+      "id": "licenciamento",
+      "name": "Licenciamento",
+      "description": "Licenciamento junto aos órgãos competentes.",
+      "icon": "document"
+    },
+    {
+      "id": "construcao",
+      "name": "Construção",
+      "description": "Construção e controle da execução.",
+      "icon": "building"
+    },
+    {
+      "id": "venda",
+      "name": "Venda e Resultados",
+      "description": "Venda do imóvel final e distribuição dos resultados.",
+      "icon": "money"
+    }
+  ],
+  "note": "O investidor entra junto com o estruturador e o promotor imobiliário e participa do lucro real do negócio."
+}

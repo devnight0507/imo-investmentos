@@ -1,0 +1,26 @@
+{
+  "title": "Quem Somos",
+  "description": "A IMO Investimentos é uma empresa especializada em estruturar investimentos imobiliários para investidores brasileiros, com foco em geração de capital por meio de negócios reais.",
+  "highlight": "Nosso trabalho não é vender imóveis. É estruturar operações completas — desde a aquisição do terreno ou ativo, passando por projeto, licenciamento e construção, até a venda do imóvel final — com lógica econômica clara, alinhamento de interesses e transparência ao longo de todo o ciclo.",
+  "europe": "Portugal e a Europa são o ambiente onde executamos esse modelo com mais estabilidade jurídica e previsibilidade. Mas o foco da IMO não é geografia: é a qualidade do negócio e a forma como o capital é rentabilizado.",
+  "mission": {
+    "title": "Missão",
+    "text": "Estruturar negócios imobiliários reais para que investidores brasileiros rentabilizem melhor seu capital, com método, transparência e execução profissional."
+  },
+  "vision": {
+    "title": "Visão",
+    "text": "Ser referência para brasileiros que desejam gerar capital por meio do mercado imobiliário, investindo com lógica de negócio e não com especulação."
+  },
+  "values": {
+    "title": "Valores",
+    "list": [
+      "Transparência",
+      "Responsabilidade",
+      "Método",
+      "Execução",
+      "Ativos reais",
+      "Alinhamento de interesses",
+      "Visão de longo prazo"
+    ]
+  }
+}

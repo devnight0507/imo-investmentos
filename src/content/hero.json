@@ -1,0 +1,21 @@
+{
+  "title": "Investir em imóveis pode ser bom. Transformar imóveis em negócio é melhor.",
+  "subtitle": "A IMO Investimentos atua no mercado imobiliário estruturando investimentos como negócios reais. Aqui, o investidor não compra um imóvel para esperar valorização futura. Ele entra junto com quem estrutura, desenvolve, constrói e vende — e lucra junto com o negócio.",
+  "description": "Acreditamos que o capital é melhor rentabilizado quando participa ativamente da criação de valor. E o mercado imobiliário é o setor onde isso acontece de forma mais concreta, controlável e previsível.",
+  "cta": {
+    "primary": {
+      "text": "Falar no WhatsApp",
+      "link": "https://wa.me/380970530699"
+    },
+    "secondary": {
+      "text": "Conhecer a IMO",
+      "link": "#about"
+    }
+  },
+  "stats": [
+    { "value": "+15%", "label": "Retorno Médio" },
+    { "value": "R$500M+", "label": "Ativos Gerenciados" },
+    { "value": "10+", "label": "Anos de Experiência" },
+    { "value": "200+", "label": "Projetos Concluídos" }
+  ]
+}
