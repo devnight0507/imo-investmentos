@@ -23,11 +23,11 @@ export default function Navbar() {
       <div className="container-custom flex items-center justify-between px-4 md:px-8">
         <a href="#">
           <Image
-            src="/logos/logo.png"
+            src={isScrolled ? '/logos/logo.png' : '/logos/logo-white.png'}
             alt="IMO Investimentos"
-            width={200}
-            height={80}
-            className="h-16 md:h-20 w-auto object-contain"
+            width={160}
+            height={48}
+            className="h-10 md:h-12 w-auto object-contain"
             priority
           />
         </a>
@@ -38,7 +38,11 @@ export default function Navbar() {
             <a
               key={item.label}
               href={item.href}
-              className="text-brand-dark hover:text-brand-medium transition-colors font-medium"
+              className={`transition-colors duration-300 font-medium ${
+                isScrolled
+                  ? 'text-brand-dark hover:text-brand-medium'
+                  : 'text-white/90 hover:text-white'
+              }`}
             >
               {item.label}
             </a>
@@ -47,7 +51,9 @@ export default function Navbar() {
 
         {/* Mobile Menu Button */}
         <button
-          className="md:hidden text-brand-dark"
+          className={`md:hidden transition-colors duration-300 ${
+            isScrolled ? 'text-brand-dark' : 'text-white'
+          }`}
           onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
         >
           <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
