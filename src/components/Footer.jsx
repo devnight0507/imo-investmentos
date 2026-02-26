@@ -1,15 +1,20 @@
+import Image from 'next/image'
 import footer from '@/content/footer.json'
-import site from '@/content/site.json'
 
 export default function Footer() {
   return (
     <footer className="bg-brand-dark text-white py-12">
       <div className="container-custom px-4 md:px-8">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
-          {/* Brand */}
+          {/* Logo */}
           <div>
-            <h3 className="text-2xl font-display font-bold mb-4">{site.name}</h3>
-            <p className="text-gray-400">{site.tagline}</p>
+            <Image
+              src="/logos/logo-white.png"
+              alt="IMO Investimentos"
+              width={160}
+              height={60}
+              className="h-12 w-auto object-contain mb-4"
+            />
           </div>
 
           {/* Navigation */}

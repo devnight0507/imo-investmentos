@@ -16,7 +16,7 @@ export default function Hero() {
           </p>
 
           {/* Stats */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8 animate-slide-up">
+          <div className="grid grid-cols-3 gap-6 mb-8 animate-slide-up">
             {hero.stats.map((stat) => (
               <div key={stat.label} className="text-center">
                 <div className="text-3xl md:text-4xl font-bold text-gold">{stat.value}</div>
@@ -28,14 +28,9 @@ export default function Hero() {
           <div className="flex flex-col sm:flex-row gap-4 animate-slide-up">
             <a
               href={hero.cta.primary.link}
-              target="_blank"
-              rel="noopener noreferrer"
               className="bg-gold text-brand-dark px-6 py-3 rounded-lg font-medium hover:bg-gold-light transition-colors text-center"
             >
               {hero.cta.primary.text}
-            </a>
-            <a href={hero.cta.secondary.link} className="border-2 border-white text-white px-6 py-3 rounded-lg font-medium hover:bg-white hover:text-brand-dark transition-colors text-center">
-              {hero.cta.secondary.text}
             </a>
           </div>
         </div>
